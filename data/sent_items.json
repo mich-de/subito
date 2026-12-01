@@ -2752,8 +2752,8 @@
     "timestamp": "2026-11-24T17:33:28.001556"
   },
   "https://www.subito.it/telefonia/samsung-s25-256-gb-grosseto-668969833.htm|Samsung S25 256GB": {
-    "price": 430,
-    "timestamp": "2026-11-24T17:33:28.005197"
+    "price": 425,
+    "timestamp": "2026-12-01T03:05:41.382345"
   },
   "https://www.subito.it/telefonia/realme-9-5g-128gb-dual-sim-snapdragon-695-reggio-calabria-669657209.htm|Galaxy Book 4": {
     "price": 60,
@@ -2882,5 +2882,13 @@
   "https://www.subito.it/telefonia/honor-magic-8-pro-air-512gb-promo-torino-670254820.htm|Honor Magic 8 Pro": {
     "price": 699,
     "timestamp": "2026-11-30T12:15:40.530154"
+  },
+  "https://www.subito.it/telefonia/samsung-s24-256gb-oristano-670286346.htm|Samsung S24 256GB": {
+    "price": 400,
+    "timestamp": "2026-12-01T03:05:41.378661"
+  },
+  "https://www.subito.it/telefonia/find-x9-pro-caserta-670301780.htm|OPPO Find X9 Pro": {
+    "price": 699,
+    "timestamp": "2026-12-01T03:05:41.384862"
   }
 }
