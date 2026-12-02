@@ -2888,8 +2888,8 @@
     "timestamp": "2026-12-01T03:05:41.378661"
   },
   "https://www.subito.it/telefonia/find-x9-pro-caserta-670301780.htm|OPPO Find X9 Pro": {
-    "price": 699,
-    "timestamp": "2026-12-01T03:05:41.384862"
+    "price": 649,
+    "timestamp": "2026-12-02T16:46:27.268448"
   },
   "https://www.subito.it/telefonia/samsung-s24-256gb-cuneo-670459835.htm|Samsung S24 256GB": {
     "price": 290,
@@ -2902,5 +2902,25 @@
   "https://www.subito.it/telefonia/samsung-galaxy-s24-256gb-black-cagliari-670425082.htm|Samsung S24 256GB": {
     "price": 400,
     "timestamp": "2026-12-01T20:53:49.373741"
+  },
+  "https://www.subito.it/telefonia/ribasso-samsung-s24-256-gb-yellow-amber-trento-669523395.htm|Samsung S24 256GB": {
+    "price": 350,
+    "timestamp": "2026-12-02T16:46:27.265977"
+  },
+  "https://www.subito.it/telefonia/google-pixel-3-xl-4-64-gb-roma-670515603.htm|Google Pixel 1-5": {
+    "price": 100,
+    "timestamp": "2026-12-02T16:46:27.270602"
+  },
+  "https://www.subito.it/informatica/galaxy-book-4-roma-670534200.htm|Galaxy Book 4": {
+    "price": 260,
+    "timestamp": "2026-12-02T16:46:27.272775"
+  },
+  "https://www.subito.it/informatica/galaxy-book-4-roma-670533751.htm|Galaxy Book 4": {
+    "price": 260,
+    "timestamp": "2026-12-02T16:46:27.274927"
+  },
+  "https://www.subito.it/telefonia/honor-magic-8-pro-512gb-global-foggia-670522514.htm|Honor Magic 8 Pro": {
+    "price": 700,
+    "timestamp": "2026-12-02T16:46:27.663131"
   }
 }
