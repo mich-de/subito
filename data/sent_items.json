@@ -2764,8 +2764,8 @@
     "timestamp": "2026-11-25T10:27:22.279262"
   },
   "https://www.subito.it/telefonia/samsung-galaxy-s24-5g-256gb-marble-grey-imperia-669734671.htm|Samsung S24 256GB": {
-    "price": 379,
-    "timestamp": "2026-11-25T20:10:55.317898"
+    "price": 279,
+    "timestamp": "2026-12-03T18:48:31.095717"
   },
   "https://www.subito.it/telefonia/samsung-s25-256gb-treviso-669756141.htm|Samsung S25 256GB": {
     "price": 430,
@@ -2922,5 +2922,9 @@
   "https://www.subito.it/telefonia/honor-magic-8-pro-512gb-global-foggia-670522514.htm|Honor Magic 8 Pro": {
     "price": 700,
     "timestamp": "2026-12-02T16:46:27.663131"
+  },
+  "https://www.subito.it/telefonia/honor-magic-8-pro-air-promo-oggi-torino-670615266.htm|Honor Magic 8 Pro": {
+    "price": 689,
+    "timestamp": "2026-12-03T18:48:31.434025"
   }
 }
