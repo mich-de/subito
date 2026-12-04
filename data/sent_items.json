@@ -1940,8 +1940,8 @@
     "timestamp": "2026-10-21T13:13:47.258039"
   },
   "https://www.subito.it/informatica/notebook-samsung-galaxy-book-4-nuovo-venezia-665403050.htm|Galaxy Book 4": {
-    "price": 390,
-    "timestamp": "2026-10-21T18:17:27.678546"
+    "price": 380,
+    "timestamp": "2026-12-04T19:00:04.175849"
   },
   "https://www.subito.it/telefonia/samsung-s24-256-gb-cover-e-vetro-roma-665530153.htm|Samsung S24 256GB": {
     "price": 380,
@@ -2704,8 +2704,8 @@
     "timestamp": "2026-11-23T09:45:51.366106"
   },
   "https://www.subito.it/telefonia/google-pixel-3-64gb-nero-venezia-669522497.htm|Google Pixel 1-5": {
-    "price": 90,
-    "timestamp": "2026-11-23T22:03:18.727343"
+    "price": 80,
+    "timestamp": "2026-12-04T19:00:04.172766"
   },
   "https://www.subito.it/telefonia/vivo-x300-pro-messina-669519686.htm|Vivo X300": {
     "price": 400,
@@ -2904,8 +2904,8 @@
     "timestamp": "2026-12-01T20:53:49.373741"
   },
   "https://www.subito.it/telefonia/ribasso-samsung-s24-256-gb-yellow-amber-trento-669523395.htm|Samsung S24 256GB": {
-    "price": 350,
-    "timestamp": "2026-12-02T16:46:27.265977"
+    "price": 390,
+    "timestamp": "2026-12-04T19:00:07.868687"
   },
   "https://www.subito.it/telefonia/google-pixel-3-xl-4-64-gb-roma-670515603.htm|Google Pixel 1-5": {
     "price": 100,
@@ -2926,5 +2926,25 @@
   "https://www.subito.it/telefonia/honor-magic-8-pro-air-promo-oggi-torino-670615266.htm|Honor Magic 8 Pro": {
     "price": 689,
     "timestamp": "2026-12-03T18:48:31.434025"
+  },
+  "https://www.subito.it/informatica/samsung-galaxy-book-4-i5-16gb-512gb-nuovo-brescia-670742508.htm|Galaxy Book 4": {
+    "price": 500,
+    "timestamp": "2026-12-04T19:00:04.178868"
+  },
+  "https://www.subito.it/telefonia/samsung-s25-256-gb-firenze-670777693.htm|Samsung S25 256GB": {
+    "price": 400,
+    "timestamp": "2026-12-04T19:00:07.871774"
+  },
+  "https://www.subito.it/telefonia/samsung-galaxy-s25-256-gb-napoli-670747962.htm|Samsung S25 256GB": {
+    "price": 430,
+    "timestamp": "2026-12-04T19:00:07.874731"
+  },
+  "https://www.subito.it/telefonia/samsung-s25-256gb-blue-navy-nuovo-brescia-670773916.htm|Samsung S25 256GB": {
+    "price": 400,
+    "timestamp": "2026-12-04T19:00:07.877695"
+  },
+  "https://www.subito.it/telefonia/google-pixel-5-archiviazione-foto-illimitata-agrigento-670751451.htm|Google Pixel 1-5": {
+    "price": 125,
+    "timestamp": "2026-12-04T19:00:07.880655"
   }
 }
