@@ -2612,8 +2612,8 @@
     "timestamp": "2026-11-19T23:48:49.871908"
   },
   "https://www.subito.it/informatica/samsung-galaxy-e-book-4-torino-668612778.htm|Galaxy Book 4": {
-    "price": 500,
-    "timestamp": "2026-11-20T16:05:59.962769"
+    "price": 400,
+    "timestamp": "2026-12-09T18:52:43.279288"
   },
   "https://www.subito.it/telefonia/samsung-galaxy-s24-256gb-reggio-calabria-669099973.htm|Samsung S24 256GB": {
     "price": 390,
@@ -3042,5 +3042,13 @@
   "https://www.subito.it/telefonia/samsung-s24-256gb-cobalt-completo-torino-671238557.htm|Samsung S24 256GB": {
     "price": 289,
     "timestamp": "2026-12-09T04:45:03.917973"
+  },
+  "https://www.subito.it/telefonia/samsung-s25-256gb-blue-navy-nuovo-brescia-671322070.htm|Samsung S25 256GB": {
+    "price": 400,
+    "timestamp": "2026-12-09T18:52:43.953848"
+  },
+  "https://www.subito.it/telefonia/honor-magic-8-pro-air-512-gb-torino-671283064.htm|Honor Magic 8 Pro": {
+    "price": 699,
+    "timestamp": "2026-12-09T18:52:43.957034"
   }
 }
