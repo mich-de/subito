@@ -1600,8 +1600,8 @@
     "timestamp": "2026-10-17T21:56:33.493809"
   },
   "https://www.subito.it/informatica/notebook-samsung-galaxy-book-4-i3-perugia-628511908.htm|Galaxy Book 4": {
-    "price": 330,
-    "timestamp": "2026-10-17T21:56:33.497286"
+    "price": 390,
+    "timestamp": "2026-12-12T09:26:32.139128"
   },
   "https://www.subito.it/informatica/samsung-galaxy-book-4-modello-np750xgj-kg5it-napoli-662416638.htm|Galaxy Book 4": {
     "price": 350,
@@ -3070,5 +3070,9 @@
   "https://www.subito.it/telefonia/oppo-find-x9-pro-512-16-ram-verbano-cusio-ossola-671494927.htm|OPPO Find X9 Pro": {
     "price": 699,
     "timestamp": "2026-12-11T18:02:47.018500"
+  },
+  "https://www.subito.it/telefonia/samsung-galaxy-s24-256-gb-grigio-padova-671561621.htm|Samsung S24 256GB": {
+    "price": 350,
+    "timestamp": "2026-12-12T09:26:32.136537"
   }
 }
