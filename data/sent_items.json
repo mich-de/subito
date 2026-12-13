@@ -976,8 +976,8 @@
     "timestamp": "2026-09-24T18:41:13.620575"
   },
   "https://www.subito.it/fotografia/vivo-smallrig-pro-video-rig-kit-per-x300-ultra-torino-656375698.htm|Vivo X300": {
-    "price": 210,
-    "timestamp": "2026-09-24T18:41:13.621905"
+    "price": 189,
+    "timestamp": "2026-12-13T01:32:33.629811"
   },
   "https://www.subito.it/telefonia/teleconvertitore-g2-200mm-vivo-x300-ultra-avellino-658470806.htm|Vivo X300": {
     "price": 250,
@@ -2700,12 +2700,12 @@
     "timestamp": "2026-11-27T13:49:21.252048"
   },
   "https://www.subito.it/telefonia/samsung-s24-5g-256gb-monza-669414076.htm|Samsung S24 256GB": {
-    "price": 400,
-    "timestamp": "2026-11-23T09:45:51.366106"
+    "price": 350,
+    "timestamp": "2026-12-13T01:32:33.621227"
   },
   "https://www.subito.it/telefonia/google-pixel-3-64gb-nero-venezia-669522497.htm|Google Pixel 1-5": {
-    "price": 80,
-    "timestamp": "2026-12-04T19:00:04.172766"
+    "price": 70,
+    "timestamp": "2026-12-13T01:32:33.626278"
   },
   "https://www.subito.it/telefonia/vivo-x300-pro-messina-669519686.htm|Vivo X300": {
     "price": 400,
@@ -3074,5 +3074,21 @@
   "https://www.subito.it/telefonia/samsung-galaxy-s24-256-gb-grigio-padova-671561621.htm|Samsung S24 256GB": {
     "price": 350,
     "timestamp": "2026-12-12T09:26:32.136537"
+  },
+  "https://www.subito.it/telefonia/samsung-galaxy-s24-256-gb-galaxy-buds-2-pro-padova-671561621.htm|Samsung S24 256GB": {
+    "price": 350,
+    "timestamp": "2026-12-13T01:32:33.617454"
+  },
+  "https://www.subito.it/informatica/samsung-galaxy-book4-512gb-ssd-16gb-dam-core-i5-varese-671581265.htm|Galaxy Book 4": {
+    "price": 429,
+    "timestamp": "2026-12-13T01:32:33.633119"
+  },
+  "https://www.subito.it/telefonia/samsung-galaxy-s24-5g-256gb-gray-12-m-garanzia-frosinone-671656261.htm|Samsung S24 256GB": {
+    "price": 399,
+    "timestamp": "2026-12-13T01:32:34.438622"
+  },
+  "https://www.subito.it/telefonia/samsung-s24-256gb-venezia-671681408.htm|Samsung S24 256GB": {
+    "price": 400,
+    "timestamp": "2026-12-13T01:32:34.442401"
   }
 }
