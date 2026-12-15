@@ -2948,8 +2948,8 @@
     "timestamp": "2026-12-04T19:00:07.880655"
   },
   "https://www.subito.it/informatica/samsung-galaxy-book-4-360-matera-670795927.htm|Galaxy Book 4": {
-    "price": 550,
-    "timestamp": "2026-12-05T01:46:34.791307"
+    "price": 450,
+    "timestamp": "2026-12-15T17:02:58.768633"
   },
   "https://www.subito.it/telefonia/vivo-x300-fe-512gb-parma-670823622.htm|Vivo X300": {
     "price": 429,
@@ -3146,5 +3146,29 @@
   "https://www.subito.it/telefonia/honor-magic-8-pro-air-512-gb-promo-natale-torino-671843744.htm|Honor Magic 8 Pro": {
     "price": 659,
     "timestamp": "2026-12-14T23:21:17.730322"
+  },
+  "https://www.subito.it/telefonia/samsung-galaxy-s24-256gb-teramo-671938549.htm|Samsung S24 256GB": {
+    "price": 350,
+    "timestamp": "2026-12-15T17:02:58.756839"
+  },
+  "https://www.subito.it/telefonia/samsung-s24-cobalt-violet-256gb-caserta-671960911.htm|Samsung S24 256GB": {
+    "price": 350,
+    "timestamp": "2026-12-15T17:02:58.760894"
+  },
+  "https://www.subito.it/telefonia/oppo-find-x9-pro-verbano-cusio-ossola-671979001.htm|OPPO Find X9 Pro": {
+    "price": 649,
+    "timestamp": "2026-12-15T17:02:58.764747"
+  },
+  "https://www.subito.it/telefonia/oppo-find-x9-pro-5g-16-512gb-nero-titanium-charc-cagliari-671931259.htm|OPPO Find X9 Pro": {
+    "price": 700,
+    "timestamp": "2026-12-15T17:03:00.039341"
+  },
+  "https://www.subito.it/telefonia/oppo-find-x9-pro-16-512-taranto-671899635.htm|OPPO Find X9 Pro": {
+    "price": 700,
+    "timestamp": "2026-12-15T17:03:00.043515"
+  },
+  "https://www.subito.it/telefonia/honor-magic-8-pro-air-512-gb-promo-natale-torino-671964578.htm|Honor Magic 8 Pro": {
+    "price": 659,
+    "timestamp": "2026-12-15T17:03:00.047354"
   }
 }
