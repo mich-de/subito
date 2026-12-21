@@ -3212,8 +3212,8 @@
     "timestamp": "2026-12-18T14:59:45.090437"
   },
   "https://www.subito.it/informatica/samsung-laptop-galaxy-book-4-torino-672368732.htm|Galaxy Book 4": {
-    "price": 310,
-    "timestamp": "2026-12-18T14:59:45.095855"
+    "price": 359,
+    "timestamp": "2026-12-21T16:07:21.884167"
   },
   "https://www.subito.it/telefonia/google-pixel-8-pro-5g-128-12-latina-672361694.htm|Google Pixel 1-5": {
     "price": 135,
@@ -3254,5 +3254,13 @@
   "https://www.subito.it/telefonia/galaxy-s24-256gb-nuovo-monza-672606199.htm|Samsung S24 256GB": {
     "price": 400,
     "timestamp": "2026-12-20T20:44:22.175125"
+  },
+  "https://www.subito.it/telefonia/honor-magic-8-pro-5g-12-512-gb-gold-perfetto-l-aquila-672638782.htm|Honor Magic 8 Pro": {
+    "price": 649,
+    "timestamp": "2026-12-21T16:07:21.879781"
+  },
+  "https://www.subito.it/telefonia/oppo-find-x9-pro-16gb-512gb-brescia-672686458.htm|OPPO Find X9 Pro": {
+    "price": 700,
+    "timestamp": "2026-12-21T16:07:22.335592"
   }
 }
