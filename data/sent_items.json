@@ -488,8 +488,8 @@
     "timestamp": "2026-08-27T13:48:15.390512"
   },
   "https://www.subito.it/telefonia/cellulare-google-pixel-3-xl-64-gb-milano-618673110.htm|Google Pixel 1-5": {
-    "price": 120,
-    "timestamp": "2026-12-18T23:37:28.176044"
+    "price": 110,
+    "timestamp": "2026-12-28T20:00:43.573053"
   },
   "https://www.subito.it/telefonia/google-pixel-watch-3-45-mm-bari-657377730.htm|Google Pixel 1-5": {
     "price": 150,
@@ -3280,8 +3280,8 @@
     "timestamp": "2026-12-23T10:53:52.228225"
   },
   "https://www.subito.it/fotografia/kit-fotografico-vivo-x300-ultra-pescara-671462934.htm|Vivo X300": {
-    "price": 340,
-    "timestamp": "2026-12-24T17:42:28.692728"
+    "price": 310,
+    "timestamp": "2026-12-28T20:00:42.920248"
   },
   "https://www.subito.it/telefonia/galaxy-s24-256gb-pisa-673081779.htm|Samsung S24 256GB": {
     "price": 340,
@@ -3322,5 +3322,29 @@
   "https://www.subito.it/telefonia/samsung-s25-256-gb-milano-673264383.htm|Samsung S25 256GB": {
     "price": 350,
     "timestamp": "2026-12-28T08:52:37.120194"
+  },
+  "https://www.subito.it/telefonia/samsung-s24-256gb-roma-673283604.htm|Samsung S24 256GB": {
+    "price": 290,
+    "timestamp": "2026-12-28T20:00:42.909763"
+  },
+  "https://www.subito.it/telefonia/samsung-s24-256gb-varese-673333572.htm|Samsung S24 256GB": {
+    "price": 350,
+    "timestamp": "2026-12-28T20:00:42.912733"
+  },
+  "https://www.subito.it/telefonia/kit-smallrig-cage-nuovo-per-vivo-x300-ultra-padova-673304487.htm|Vivo X300": {
+    "price": 180,
+    "timestamp": "2026-12-28T20:00:42.915221"
+  },
+  "https://www.subito.it/fotografia/teleobiettivo-kit-fotografico-vivo-x300-ultra-padova-673305675.htm|Vivo X300": {
+    "price": 250,
+    "timestamp": "2026-12-28T20:00:42.917700"
+  },
+  "https://www.subito.it/informatica/samsung-galaxy-book-4-i5-16gb-512gb-nuovo-milano-673303223.htm|Galaxy Book 4": {
+    "price": 500,
+    "timestamp": "2026-12-28T20:00:42.922743"
+  },
+  "https://www.subito.it/telefonia/samsung-galaxy-s25-256-gb-in-garanzia-palermo-672484425.htm|Samsung S25 256GB": {
+    "price": 430,
+    "timestamp": "2026-12-28T20:00:43.570309"
   }
 }
