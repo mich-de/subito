@@ -3272,8 +3272,8 @@
     "timestamp": "2026-12-22T11:24:12.912870"
   },
   "https://www.subito.it/fotografia/custodia-per-vivo-x500-pro-max-x300-ultra-kit-foto-monza-672810937.htm|Vivo X300": {
-    "price": 20,
-    "timestamp": "2026-12-22T18:16:18.781663"
+    "price": 19,
+    "timestamp": "2026-12-30T21:41:05.686860"
   },
   "https://www.subito.it/telefonia/samsung-s24-256-gb-nero-condizioni-eccellenti-roma-672856187.htm|Samsung S24 256GB": {
     "price": 350,
@@ -3378,5 +3378,17 @@
   "https://www.subito.it/informatica/samsung-galaxy-book-4-bari-673549031.htm|Galaxy Book 4": {
     "price": 399,
     "timestamp": "2026-12-30T15:33:48.429259"
+  },
+  "https://www.subito.it/telefonia/samsung-galaxy-s24-256gb-grigio-scatola-originale-siracusa-673592893.htm|Samsung S24 256GB": {
+    "price": 330,
+    "timestamp": "2026-12-30T21:41:05.683844"
+  },
+  "https://www.subito.it/informatica/samsung-galaxy-book-4-16-ram-1-tb-napoli-673589975.htm|Galaxy Book 4": {
+    "price": 450,
+    "timestamp": "2026-12-30T21:41:05.689514"
+  },
+  "https://www.subito.it/telefonia/oppo-find-x9-pro-trento-672044080.htm|OPPO Find X9 Pro": {
+    "price": 700,
+    "timestamp": "2026-12-30T21:41:06.024921"
   }
 }
