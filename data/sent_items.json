@@ -1372,8 +1372,8 @@
     "timestamp": "2026-10-13T11:03:30.042795"
   },
   "https://www.subito.it/telefonia/oppo-find-x9-pro-kit-sassari-664396914.htm|OPPO Find X9 Pro": {
-    "price": 350,
-    "timestamp": "2026-10-13T18:12:19.102329"
+    "price": 275,
+    "timestamp": "2026-12-30T15:33:48.419081"
   },
   "https://www.subito.it/telefonia/honor-magic-8-pro-air-padova-664432746.htm|Honor Magic 8 Pro": {
     "price": 539,
@@ -3366,5 +3366,17 @@
   "https://www.subito.it/telefonia/honor-magic-4-pro-8-256gb-si-alle-permute-brindisi-673497214.htm|Honor Magic 8 Pro": {
     "price": 239,
     "timestamp": "2026-12-30T00:27:24.363070"
+  },
+  "https://www.subito.it/telefonia/honor-magic-8-pro-nuovo-sigillato-avellino-673529690.htm|Honor Magic 8 Pro": {
+    "price": 10,
+    "timestamp": "2026-12-30T15:33:48.422581"
+  },
+  "https://www.subito.it/telefonia/honor-magic-8-pro-512-glacial-silver-roma-673561391.htm|Honor Magic 8 Pro": {
+    "price": 639,
+    "timestamp": "2026-12-30T15:33:48.425928"
+  },
+  "https://www.subito.it/informatica/samsung-galaxy-book-4-bari-673549031.htm|Galaxy Book 4": {
+    "price": 399,
+    "timestamp": "2026-12-30T15:33:48.429259"
   }
 }
