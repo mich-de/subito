@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-09-06T17:29:55.609863",
-    "device": "Samsung S24 256GB",
-    "price": 400
-  },
-  {
     "timestamp": "2026-09-06T19:37:17.851231",
     "device": "Samsung S24 256GB",
     "price": 400
@@ -2496,6 +2491,11 @@
   },
   {
     "timestamp": "2026-12-31T17:57:40.752234",
+    "device": "Samsung S24 256GB",
+    "price": 200
+  },
+  {
+    "timestamp": "2026-12-31T23:31:19.005007",
     "device": "Samsung S24 256GB",
     "price": 200
   }
