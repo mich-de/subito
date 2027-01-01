@@ -3402,5 +3402,13 @@
   "https://www.subito.it/telefonia/s25-edge-256-gb-milano-673682275.htm|Samsung S25 256GB": {
     "price": 400,
     "timestamp": "2026-12-31T23:28:51.564081"
+  },
+  "https://www.subito.it/telefonia/samsung-galaxy-s24-256gb-torino-673744162.htm|Samsung S24 256GB": {
+    "price": 320,
+    "timestamp": "2027-01-01T20:30:23.058985"
+  },
+  "https://www.subito.it/telefonia/honor-magic-4-pro-8-255gb-si-alle-permute-brindisi-673707712.htm|Honor Magic 8 Pro": {
+    "price": 229,
+    "timestamp": "2027-01-01T20:30:23.061869"
   }
 }
