@@ -7,7 +7,7 @@
     "location": "Rho (MI)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:25:40.518666+02:00",
+    "date": "2027-01-01T05:58:23.513918+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": false,
     "max_price": 360
@@ -20,7 +20,7 @@
     "location": "Noto (SR)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:25:40.518677+02:00",
+    "date": "2027-01-01T05:58:23.513929+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": false,
     "max_price": 360
@@ -33,7 +33,7 @@
     "location": "Noto (SR)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:25:40.518690+02:00",
+    "date": "2027-01-01T05:58:23.513942+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": false,
     "max_price": 360
@@ -46,7 +46,7 @@
     "location": "Teramo (TE)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:25:40.518701+02:00",
+    "date": "2027-01-01T05:58:23.513952+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": false,
     "max_price": 360
@@ -59,7 +59,7 @@
     "location": "Arezzo (AR)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:25:40.518707+02:00",
+    "date": "2027-01-01T05:58:23.513958+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": false,
     "max_price": 360
@@ -72,7 +72,7 @@
     "location": "L'Aquila (AQ)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:25:53.546754+02:00",
+    "date": "2027-01-01T05:58:37.121211+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": false,
     "max_price": 360
@@ -85,7 +85,7 @@
     "location": "Sanremo (IM)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:26:01.471126+02:00",
+    "date": "2027-01-01T05:58:46.169698+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": false,
     "max_price": 360
@@ -98,7 +98,7 @@
     "location": "Foligno (PG)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:26:01.471154+02:00",
+    "date": "2027-01-01T05:58:46.169726+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": false,
     "max_price": 360
@@ -111,7 +111,7 @@
     "location": "Caserta (CE)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:26:01.471175+02:00",
+    "date": "2027-01-01T05:58:46.169747+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": false,
     "max_price": 360
@@ -124,7 +124,7 @@
     "location": "Chatillon (AO)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:26:01.471196+02:00",
+    "date": "2027-01-01T05:58:46.169766+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": false,
     "max_price": 360
@@ -137,7 +137,7 @@
     "location": "Alpignano (TO)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:26:01.471204+02:00",
+    "date": "2027-01-01T05:58:46.169773+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": false,
     "max_price": 360
@@ -150,7 +150,7 @@
     "location": "Crotone (KR)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:02.916713+02:00",
+    "date": "2027-01-01T05:59:57.872085+02:00",
     "product_name": "Samsung S25 512GB",
     "near_miss": false,
     "max_price": 400
@@ -163,7 +163,7 @@
     "location": "Aosta (AO)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:12.422082+02:00",
+    "date": "2027-01-01T06:00:09.410275+02:00",
     "product_name": "OPPO Find X9 Pro",
     "near_miss": false,
     "max_price": 650
@@ -176,7 +176,7 @@
     "location": "Sassari (SS)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:12.422125+02:00",
+    "date": "2027-01-01T06:00:09.410320+02:00",
     "product_name": "OPPO Find X9 Pro",
     "near_miss": false,
     "max_price": 650
@@ -189,7 +189,7 @@
     "location": "Torino (TO)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:12.422134+02:00",
+    "date": "2027-01-01T06:00:09.410329+02:00",
     "product_name": "OPPO Find X9 Pro",
     "near_miss": false,
     "max_price": 650
@@ -202,7 +202,7 @@
     "location": "Sant'Angelo dei Lombardi (AV)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:20.807391+02:00",
+    "date": "2027-01-01T06:00:18.861605+02:00",
     "product_name": "Honor Magic 8 Pro",
     "near_miss": false,
     "max_price": 650
@@ -215,7 +215,7 @@
     "location": "Castellana Grotte (BA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:20.807410+02:00",
+    "date": "2027-01-01T06:00:18.861624+02:00",
     "product_name": "Honor Magic 8 Pro",
     "near_miss": false,
     "max_price": 650
@@ -228,7 +228,7 @@
     "location": "Ostuni (BR)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:20.807416+02:00",
+    "date": "2027-01-01T06:00:18.861630+02:00",
     "product_name": "Honor Magic 8 Pro",
     "near_miss": false,
     "max_price": 650
@@ -241,7 +241,7 @@
     "location": "Nola (NA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:20.807429+02:00",
+    "date": "2027-01-01T06:00:18.861643+02:00",
     "product_name": "Honor Magic 8 Pro",
     "near_miss": false,
     "max_price": 650
@@ -254,7 +254,7 @@
     "location": "Cortona (AR)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:44.905023+02:00",
+    "date": "2027-01-01T06:00:43.570712+02:00",
     "product_name": "Google Pixel 1-5",
     "near_miss": false,
     "max_price": 100
@@ -267,7 +267,7 @@
     "location": "Castiglione delle Stiviere (MN)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:48.692299+02:00",
+    "date": "2027-01-01T06:00:47.828635+02:00",
     "product_name": "Google Pixel 1-5",
     "near_miss": false,
     "max_price": 100
@@ -280,7 +280,7 @@
     "location": "Castelnuovo di Garfagnana (LU)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:50.589093+02:00",
+    "date": "2027-01-01T06:00:49.920225+02:00",
     "product_name": "Google Pixel 1-5",
     "near_miss": false,
     "max_price": 100
@@ -293,7 +293,7 @@
     "location": "Trieste (TS)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:58.534943+02:00",
+    "date": "2027-01-01T06:00:58.735488+02:00",
     "product_name": "Google Pixel 1-5",
     "near_miss": false,
     "max_price": 100
@@ -306,7 +306,7 @@
     "location": "Ladispoli (RM)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:58.534990+02:00",
+    "date": "2027-01-01T06:00:58.735538+02:00",
     "product_name": "Google Pixel 1-5",
     "near_miss": false,
     "max_price": 100
@@ -319,7 +319,7 @@
     "location": "Lugo (RA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:58.534995+02:00",
+    "date": "2027-01-01T06:00:58.735544+02:00",
     "product_name": "Google Pixel 1-5",
     "near_miss": false,
     "max_price": 100
@@ -332,7 +332,7 @@
     "location": "Milano (MI)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:06.140771+02:00",
+    "date": "2027-01-01T06:01:06.989736+02:00",
     "product_name": "Google Pixel 1-5",
     "near_miss": false,
     "max_price": 100
@@ -345,7 +345,7 @@
     "location": "Siracusa (SR)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:06.140814+02:00",
+    "date": "2027-01-01T06:01:06.989780+02:00",
     "product_name": "Google Pixel 1-5",
     "near_miss": false,
     "max_price": 100
@@ -358,7 +358,7 @@
     "location": "Portici (NA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:20.448480+02:00",
+    "date": "2027-01-01T06:01:22.922234+02:00",
     "product_name": "Vivo X300",
     "near_miss": false,
     "max_price": 400
@@ -371,7 +371,7 @@
     "location": "Bellusco (MB)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:20.448531+02:00",
+    "date": "2027-01-01T06:01:22.922282+02:00",
     "product_name": "Vivo X300",
     "near_miss": false,
     "max_price": 400
@@ -384,7 +384,7 @@
     "location": "Cittadella (PD)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:20.448554+02:00",
+    "date": "2027-01-01T06:01:22.922301+02:00",
     "product_name": "Vivo X300",
     "near_miss": false,
     "max_price": 400
@@ -397,7 +397,7 @@
     "location": "Piobesi Torinese (TO)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:20.448559+02:00",
+    "date": "2027-01-01T06:01:22.922306+02:00",
     "product_name": "Vivo X300",
     "near_miss": false,
     "max_price": 400
@@ -410,7 +410,7 @@
     "location": "Loreto Aprutino (PE)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:20.448565+02:00",
+    "date": "2027-01-01T06:01:22.922313+02:00",
     "product_name": "Vivo X300",
     "near_miss": false,
     "max_price": 400
@@ -423,7 +423,7 @@
     "location": "Rho (MI)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:24.742863+02:00",
+    "date": "2027-01-01T06:01:28.082905+02:00",
     "product_name": "Lenovo IdeaPad slim 5",
     "near_miss": false,
     "max_price": 500
@@ -436,7 +436,7 @@
     "location": "Piove di Sacco (PD)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:24.742892+02:00",
+    "date": "2027-01-01T06:01:28.082936+02:00",
     "product_name": "Lenovo IdeaPad slim 5",
     "near_miss": false,
     "max_price": 500
@@ -449,7 +449,7 @@
     "location": "Piove di Sacco (PD)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:24.742906+02:00",
+    "date": "2027-01-01T06:01:28.082950+02:00",
     "product_name": "Lenovo IdeaPad slim 5",
     "near_miss": false,
     "max_price": 500
@@ -462,7 +462,7 @@
     "location": "Piove di Sacco (PD)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:24.742911+02:00",
+    "date": "2027-01-01T06:01:28.082956+02:00",
     "product_name": "Lenovo IdeaPad slim 5",
     "near_miss": false,
     "max_price": 500
@@ -475,7 +475,7 @@
     "location": "Piove di Sacco (PD)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:24.742916+02:00",
+    "date": "2027-01-01T06:01:28.082961+02:00",
     "product_name": "Lenovo IdeaPad slim 5",
     "near_miss": false,
     "max_price": 500
@@ -488,7 +488,7 @@
     "location": "Piove di Sacco (PD)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:28.539116+02:00",
+    "date": "2027-01-01T06:01:32.205581+02:00",
     "product_name": "Lenovo IdeaPad slim 5",
     "near_miss": false,
     "max_price": 500
@@ -501,7 +501,7 @@
     "location": "Modena (MO)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:32.289358+02:00",
+    "date": "2027-01-01T06:01:36.415560+02:00",
     "product_name": "Lenovo IdeaPad slim 5",
     "near_miss": false,
     "max_price": 500
@@ -514,7 +514,7 @@
     "location": "Pontida (BG)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:34.195558+02:00",
+    "date": "2027-01-01T06:01:38.717610+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -527,7 +527,7 @@
     "location": "Milazzo (ME)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:34.195603+02:00",
+    "date": "2027-01-01T06:01:38.717653+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -540,7 +540,7 @@
     "location": "Carmagnola (TO)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:34.195612+02:00",
+    "date": "2027-01-01T06:01:38.717662+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -553,7 +553,7 @@
     "location": "Napoli (NA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:34.195618+02:00",
+    "date": "2027-01-01T06:01:38.717668+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -566,7 +566,7 @@
     "location": "Ancona (AN)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:34.195625+02:00",
+    "date": "2027-01-01T06:01:38.717676+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -579,7 +579,7 @@
     "location": "Barcellona Pozzo di Gotto (ME)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:34.195633+02:00",
+    "date": "2027-01-01T06:01:38.717683+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -592,7 +592,7 @@
     "location": "Carpi (MO)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:34.195657+02:00",
+    "date": "2027-01-01T06:01:38.717688+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -605,7 +605,7 @@
     "location": "Belvedere Marittimo (CS)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:34.195667+02:00",
+    "date": "2027-01-01T06:01:38.717693+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -618,7 +618,7 @@
     "location": "Piombino (LI)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:34.195672+02:00",
+    "date": "2027-01-01T06:01:38.717698+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -631,7 +631,7 @@
     "location": "Napoli (NA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:34.195677+02:00",
+    "date": "2027-01-01T06:01:38.717702+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -644,7 +644,7 @@
     "location": "Budoni (OT)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:34.195683+02:00",
+    "date": "2027-01-01T06:01:38.717708+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -657,7 +657,7 @@
     "location": "Legnano (MI)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:34.195688+02:00",
+    "date": "2027-01-01T06:01:38.717713+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -670,7 +670,7 @@
     "location": "Chieti (CH)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:34.195694+02:00",
+    "date": "2027-01-01T06:01:38.717719+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -683,7 +683,7 @@
     "location": "Gubbio (PG)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.138900+02:00",
+    "date": "2027-01-01T06:01:40.813418+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -696,7 +696,7 @@
     "location": "Reggio nell'Emilia (RE)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.138912+02:00",
+    "date": "2027-01-01T06:01:40.813433+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -709,7 +709,7 @@
     "location": "Monselice (PD)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.138918+02:00",
+    "date": "2027-01-01T06:01:40.813439+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -722,7 +722,7 @@
     "location": "Guidonia Montecelio (RM)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.138923+02:00",
+    "date": "2027-01-01T06:01:40.813444+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -735,7 +735,7 @@
     "location": "Milano (MI)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.138928+02:00",
+    "date": "2027-01-01T06:01:40.813449+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -748,7 +748,7 @@
     "location": "Grantorto (PD)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.138933+02:00",
+    "date": "2027-01-01T06:01:40.813455+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -761,7 +761,7 @@
     "location": "Camponogara (VE)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.138942+02:00",
+    "date": "2027-01-01T06:01:40.813465+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -774,7 +774,7 @@
     "location": "Latina (LT)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.138947+02:00",
+    "date": "2027-01-01T06:01:40.813469+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -787,7 +787,7 @@
     "location": "Mantova (MN)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.138952+02:00",
+    "date": "2027-01-01T06:01:40.813474+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -800,7 +800,7 @@
     "location": "Roma (RM)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.138957+02:00",
+    "date": "2027-01-01T06:01:40.813479+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -813,7 +813,7 @@
     "location": "Catania (CT)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.138961+02:00",
+    "date": "2027-01-01T06:01:40.813484+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -826,7 +826,7 @@
     "location": "Partinico (PA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.138966+02:00",
+    "date": "2027-01-01T06:01:40.813489+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -839,7 +839,7 @@
     "location": "Campobasso (CB)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.138974+02:00",
+    "date": "2027-01-01T06:01:40.813497+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -852,7 +852,7 @@
     "location": "Rimini (RN)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.138979+02:00",
+    "date": "2027-01-01T06:01:40.813503+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -865,7 +865,7 @@
     "location": "Roma (RM)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.138984+02:00",
+    "date": "2027-01-01T06:01:40.813508+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -878,7 +878,7 @@
     "location": "Torino (TO)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.138988+02:00",
+    "date": "2027-01-01T06:01:40.813513+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -891,7 +891,7 @@
     "location": "Padova (PD)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.138993+02:00",
+    "date": "2027-01-01T06:01:40.813517+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -904,7 +904,7 @@
     "location": "Sannicandro di Bari (BA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.138998+02:00",
+    "date": "2027-01-01T06:01:40.813522+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -917,7 +917,7 @@
     "location": "Palermo (PA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.139003+02:00",
+    "date": "2027-01-01T06:01:40.813527+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -930,7 +930,7 @@
     "location": "Monte Compatri (RM)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.139009+02:00",
+    "date": "2027-01-01T06:01:40.813534+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -943,7 +943,7 @@
     "location": "Putignano (BA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.139014+02:00",
+    "date": "2027-01-01T06:01:40.813539+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -956,7 +956,7 @@
     "location": "Roma (RM)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.139021+02:00",
+    "date": "2027-01-01T06:01:40.813545+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -969,7 +969,7 @@
     "location": "Napoli (NA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.139025+02:00",
+    "date": "2027-01-01T06:01:40.813550+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -982,7 +982,7 @@
     "location": "Milano (MI)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:36.139032+02:00",
+    "date": "2027-01-01T06:01:40.813556+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -995,7 +995,7 @@
     "location": "Ragusa (RG)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996255+02:00",
+    "date": "2027-01-01T06:01:42.903101+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1008,7 +1008,7 @@
     "location": "Ravarino (MO)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996278+02:00",
+    "date": "2027-01-01T06:01:42.903163+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1021,7 +1021,7 @@
     "location": "Brugherio (MB)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996286+02:00",
+    "date": "2027-01-01T06:01:42.903172+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1034,7 +1034,7 @@
     "location": "Napoli (NA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996292+02:00",
+    "date": "2027-01-01T06:01:42.903178+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1047,7 +1047,7 @@
     "location": "Napoli (NA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996297+02:00",
+    "date": "2027-01-01T06:01:42.903183+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1060,7 +1060,7 @@
     "location": "Pescara (PE)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996302+02:00",
+    "date": "2027-01-01T06:01:42.903188+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1073,7 +1073,7 @@
     "location": "Monteforte d'Alpone (VR)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996308+02:00",
+    "date": "2027-01-01T06:01:42.903193+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1086,7 +1086,7 @@
     "location": "Taranto (TA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996318+02:00",
+    "date": "2027-01-01T06:01:42.903206+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1099,7 +1099,7 @@
     "location": "Ladispoli (RM)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996323+02:00",
+    "date": "2027-01-01T06:01:42.903211+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1112,7 +1112,7 @@
     "location": "Sant'Arpino (CE)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996327+02:00",
+    "date": "2027-01-01T06:01:42.903216+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1125,7 +1125,7 @@
     "location": "Milano (MI)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996332+02:00",
+    "date": "2027-01-01T06:01:42.903221+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1138,7 +1138,7 @@
     "location": "Avellino (AV)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996336+02:00",
+    "date": "2027-01-01T06:01:42.903225+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1151,7 +1151,7 @@
     "location": "Vipiteno (BZ)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996341+02:00",
+    "date": "2027-01-01T06:01:42.903230+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1164,7 +1164,7 @@
     "location": "Reggio di Calabria (RC)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996346+02:00",
+    "date": "2027-01-01T06:01:42.903235+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1177,7 +1177,7 @@
     "location": "Putignano (BA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996351+02:00",
+    "date": "2027-01-01T06:01:42.903240+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1190,7 +1190,7 @@
     "location": "Napoli (NA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996358+02:00",
+    "date": "2027-01-01T06:01:42.903246+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1203,7 +1203,7 @@
     "location": "Castellaneta (TA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996362+02:00",
+    "date": "2027-01-01T06:01:42.903251+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1216,7 +1216,7 @@
     "location": "Bari (BA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996367+02:00",
+    "date": "2027-01-01T06:01:42.903256+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1229,7 +1229,7 @@
     "location": "Trapani (TP)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996372+02:00",
+    "date": "2027-01-01T06:01:42.903261+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1242,7 +1242,7 @@
     "location": "Ortona (CH)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:42.007261+02:00",
+    "date": "2027-01-01T06:01:47.491296+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1255,7 +1255,7 @@
     "location": "Gorizia (GO)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:45.530488+02:00",
+    "date": "2027-01-01T06:01:51.150404+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1268,7 +1268,7 @@
     "location": "Bari (BA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:45.530529+02:00",
+    "date": "2027-01-01T06:01:51.150450+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1281,7 +1281,7 @@
     "location": "Villadossola (VB)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:45.530538+02:00",
+    "date": "2027-01-01T06:01:51.150460+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1294,7 +1294,7 @@
     "location": "Piove di Sacco (PD)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:45.530545+02:00",
+    "date": "2027-01-01T06:01:51.150468+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1307,7 +1307,7 @@
     "location": "Piove di Sacco (PD)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:45.530550+02:00",
+    "date": "2027-01-01T06:01:51.150474+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1320,7 +1320,7 @@
     "location": "Brescia (BS)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:47.877171+02:00",
+    "date": "2027-01-01T06:01:53.059726+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": false,
     "max_price": 500
@@ -1333,7 +1333,7 @@
     "location": "Monza (MB)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:25:40.518712+02:00",
+    "date": "2027-01-01T05:58:23.513963+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": true,
     "max_price": 360
@@ -1346,7 +1346,7 @@
     "location": "Corigliano-Rossano (CS)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:25:40.518721+02:00",
+    "date": "2027-01-01T05:58:23.513973+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": true,
     "max_price": 360
@@ -1359,7 +1359,7 @@
     "location": "Gallarate (VA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:25:40.518729+02:00",
+    "date": "2027-01-01T05:58:23.513980+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": true,
     "max_price": 360
@@ -1372,7 +1372,7 @@
     "location": "Verona (VR)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:25:40.518746+02:00",
+    "date": "2027-01-01T05:58:23.513998+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": true,
     "max_price": 360
@@ -1385,7 +1385,7 @@
     "location": "Formigine (MO)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:26:01.471208+02:00",
+    "date": "2027-01-01T05:58:46.169778+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": true,
     "max_price": 360
@@ -1398,7 +1398,7 @@
     "location": "Sesto San Giovanni (MI)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:26:01.471213+02:00",
+    "date": "2027-01-01T05:58:46.169783+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": true,
     "max_price": 360
@@ -1411,7 +1411,7 @@
     "location": "Viareggio (LU)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:26:01.471218+02:00",
+    "date": "2027-01-01T05:58:46.169788+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": true,
     "max_price": 360
@@ -1424,7 +1424,7 @@
     "location": "Reggio di Calabria (RC)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:26:01.471230+02:00",
+    "date": "2027-01-01T05:58:46.169800+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": true,
     "max_price": 360
@@ -1437,7 +1437,7 @@
     "location": "Bagheria (PA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:26:03.390268+02:00",
+    "date": "2027-01-01T05:58:48.195591+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": true,
     "max_price": 360
@@ -1450,7 +1450,7 @@
     "location": "Bologna (BO)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:26:03.390294+02:00",
+    "date": "2027-01-01T05:58:48.195620+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": true,
     "max_price": 360
@@ -1463,7 +1463,7 @@
     "location": "Piacenza (PC)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:26:03.390315+02:00",
+    "date": "2027-01-01T05:58:48.195641+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": true,
     "max_price": 360
@@ -1476,7 +1476,7 @@
     "location": "Venezia (VE)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:26:03.390321+02:00",
+    "date": "2027-01-01T05:58:48.195647+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": true,
     "max_price": 360
@@ -1489,7 +1489,7 @@
     "location": "Frosinone (FR)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:26:03.390327+02:00",
+    "date": "2027-01-01T05:58:48.195653+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": true,
     "max_price": 360
@@ -1502,7 +1502,7 @@
     "location": "Tortoli' (OG)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:26:03.390338+02:00",
+    "date": "2027-01-01T05:58:48.195664+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": true,
     "max_price": 360
@@ -1515,7 +1515,7 @@
     "location": "Genova (GE)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:26:03.390342+02:00",
+    "date": "2027-01-01T05:58:48.195669+02:00",
     "product_name": "Samsung S24 256GB",
     "near_miss": true,
     "max_price": 360
@@ -1528,7 +1528,7 @@
     "location": "Pavia (PV)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:26:11.063881+02:00",
+    "date": "2027-01-01T05:58:56.811096+02:00",
     "product_name": "Samsung S25 256GB",
     "near_miss": true,
     "max_price": 380
@@ -1541,7 +1541,7 @@
     "location": "Milano (MI)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:26:25.025423+02:00",
+    "date": "2027-01-01T05:59:12.453937+02:00",
     "product_name": "Samsung S25 256GB",
     "near_miss": true,
     "max_price": 380
@@ -1554,7 +1554,7 @@
     "location": "Volla (NA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:26:33.019327+02:00",
+    "date": "2027-01-01T05:59:21.446534+02:00",
     "product_name": "Samsung S25 256GB",
     "near_miss": true,
     "max_price": 380
@@ -1567,7 +1567,7 @@
     "location": "Castellarano (RE)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:12.422140+02:00",
+    "date": "2027-01-01T06:00:09.410336+02:00",
     "product_name": "OPPO Find X9 Pro",
     "near_miss": true,
     "max_price": 650
@@ -1580,7 +1580,7 @@
     "location": "Lecce (LE)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:12.422145+02:00",
+    "date": "2027-01-01T06:00:09.410341+02:00",
     "product_name": "OPPO Find X9 Pro",
     "near_miss": true,
     "max_price": 650
@@ -1593,7 +1593,7 @@
     "location": "Terragnolo (TN)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:12.422150+02:00",
+    "date": "2027-01-01T06:00:09.410347+02:00",
     "product_name": "OPPO Find X9 Pro",
     "near_miss": true,
     "max_price": 650
@@ -1606,7 +1606,7 @@
     "location": "Avellino (AV)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:12.422155+02:00",
+    "date": "2027-01-01T06:00:09.410352+02:00",
     "product_name": "OPPO Find X9 Pro",
     "near_miss": true,
     "max_price": 650
@@ -1619,7 +1619,7 @@
     "location": "Sant'Arpino (CE)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:20.807436+02:00",
+    "date": "2027-01-01T06:00:18.861650+02:00",
     "product_name": "Honor Magic 8 Pro",
     "near_miss": true,
     "max_price": 650
@@ -1632,7 +1632,7 @@
     "location": "Torino (TO)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:20.807441+02:00",
+    "date": "2027-01-01T06:00:18.861655+02:00",
     "product_name": "Honor Magic 8 Pro",
     "near_miss": true,
     "max_price": 650
@@ -1645,7 +1645,7 @@
     "location": "Foggia (FG)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:20.807446+02:00",
+    "date": "2027-01-01T06:00:18.861660+02:00",
     "product_name": "Honor Magic 8 Pro",
     "near_miss": true,
     "max_price": 650
@@ -1658,7 +1658,7 @@
     "location": "Altamura (BA)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:52.509865+02:00",
+    "date": "2027-01-01T06:00:52.281104+02:00",
     "product_name": "Google Pixel 1-5",
     "near_miss": true,
     "max_price": 100
@@ -1671,7 +1671,7 @@
     "location": "Paderno Dugnano (MI)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:27:58.535005+02:00",
+    "date": "2027-01-01T06:00:58.735553+02:00",
     "product_name": "Google Pixel 1-5",
     "near_miss": true,
     "max_price": 100
@@ -1684,7 +1684,7 @@
     "location": "Udine (UD)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996376+02:00",
+    "date": "2027-01-01T06:01:42.903266+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": true,
     "max_price": 500
@@ -1697,7 +1697,7 @@
     "location": "Genova (GE)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996381+02:00",
+    "date": "2027-01-01T06:01:42.903271+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": true,
     "max_price": 500
@@ -1710,7 +1710,7 @@
     "location": "Figline e Incisa Valdarno (FI)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996390+02:00",
+    "date": "2027-01-01T06:01:42.903280+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": true,
     "max_price": 500
@@ -1723,7 +1723,7 @@
     "location": "Magenta (MI)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996395+02:00",
+    "date": "2027-01-01T06:01:42.903285+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": true,
     "max_price": 500
@@ -1736,7 +1736,7 @@
     "location": "Piacenza (PC)",
     "shipping": true,
     "condition": "usato",
-    "date": "2027-01-01T01:28:37.996399+02:00",
+    "date": "2027-01-01T06:01:42.903290+02:00",
     "product_name": "Galaxy Book 4",
     "near_miss": true,
     "max_price": 500
